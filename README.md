@@ -38,6 +38,8 @@ cp "tea-sandrone-pet-run/package/tea-sandrone/spritesheet.webp" \
 
 再次输入 `/pet` 可以收起桌宠。若更新后仍显示旧动画，先收起桌宠，再刷新并重新选择一次。
 
+Linux/终端用户可阅读完整说明中的 [Codex CLI 中使用](./Codex桌宠配置与使用说明.md) 一节。
+
 ## 目录说明
 
 ```text
@@ -67,7 +69,7 @@ cp "tea-sandrone-pet-run/package/tea-sandrone/spritesheet.webp" \
 | 可安装配置 | [`tea-sandrone-pet-run/package/tea-sandrone/pet.json`](./tea-sandrone-pet-run/package/tea-sandrone/pet.json) |
 | 可安装图集 | [`tea-sandrone-pet-run/package/tea-sandrone/spritesheet.webp`](./tea-sandrone-pet-run/package/tea-sandrone/spritesheet.webp) |
 | 最终图集 | [`tea-sandrone-pet-run/final/spritesheet-extended.webp`](./tea-sandrone-pet-run/final/spritesheet-extended.webp) |
-| 完整动作预览 | [`tea-sandrone-pet-run/qa/contact-sheet-extended.png`](./tea-sandrone-pet-run/qa/contact-sheet-extended.png) |
+| 动作总览图 | [`tea-sandrone-pet-run/qa/contact-sheet-extended.png`](./tea-sandrone-pet-run/qa/contact-sheet-extended.png) |
 | 动画 GIF | [`tea-sandrone-pet-run/qa/previews/`](./tea-sandrone-pet-run/qa/previews/) |
 | 旧版跺脚动作备份 | [`tea-sandrone-pet-run/back/jumping.gif`](./tea-sandrone-pet-run/back/jumping.gif) |
 | v2 校验报告 | [`tea-sandrone-pet-run/final/validation-extended.json`](./tea-sandrone-pet-run/final/validation-extended.json) |
