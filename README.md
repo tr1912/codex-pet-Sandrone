@@ -57,7 +57,7 @@ Linux/终端用户可阅读完整说明中的 [Codex CLI 中使用](./Codex桌�
 | --- | --- |
 | `package/tea-sandrone/` | 可直接复制到 Codex pets 目录的安装包。 |
 | `final/` | 最终 v2 图集和校验报告。 |
-| `qa/` | 动画 GIF、完整接触表和质量检查报告。 |
+| `qa/` | 动画 GIF、动作总览图和质量检查报告。 |
 | `references/` | 生成桌宠时整理后的参考图。 |
 | `back/` | 被替换文件的备份；当前保存旧版 `jumping.gif` 及其 SHA-256。 |
 | `repair-jumping/` | 傲娇跺脚动作修复过程的中间文件和测试，普通用户无需使用。 |
