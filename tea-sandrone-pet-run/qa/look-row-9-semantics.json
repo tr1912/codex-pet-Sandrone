@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "row": "look-row-9",
+  "reviewed_by": "independent_visual_worker",
+  "summary": "Eight registered poses progress coherently from up through screen-right toward down-right with stable identity, eye construction, scale, baseline, headwear, and attached tea props.",
+  "directions": [
+    {"degree": "000", "expected": "up", "verdict": "pass", "reason": "Pupils rise clearly and chin lifts slightly."},
+    {"degree": "022.5", "expected": "up-right", "verdict": "pass", "reason": "Eyes remain up while beginning to turn screen-right."},
+    {"degree": "045", "expected": "up-right", "verdict": "pass", "reason": "Upward gaze and rightward head turn are both readable."},
+    {"degree": "067.5", "expected": "up-right", "verdict": "pass", "reason": "Rightward turn strengthens while eyelids retain the upward cue."},
+    {"degree": "090", "expected": "right", "verdict": "pass", "reason": "Nose, pupils, and three-quarter face unmistakably point screen-right."},
+    {"degree": "112.5", "expected": "down-right", "verdict": "pass", "reason": "Rightward turn remains while eyelids lower and the head begins to pitch down."},
+    {"degree": "135", "expected": "down-right", "verdict": "pass", "reason": "Head pitches farther down while the right-facing side remains visible."},
+    {"degree": "157.5", "expected": "down-right", "verdict": "warning", "reason": "Closed eyes weaken the horizontal eye cue, but the head remains turned right and pitched down with natural continuity toward 180."}
+  ],
+  "hard_failures": [],
+  "repair_note": null
+}

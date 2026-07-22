@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "row": "look-row-10",
+  "reviewed_by": "independent_visual_worker",
+  "summary": "All eight poses preserve identity, attached props, scale and baseline while progressing continuously through the image-left half; 180 down and 270 screen-left pass their cardinal hard gates.",
+  "directions": [
+    {"degree": "180", "expected": "down", "verdict": "pass", "reason": "Frontal down gaze with lowered pupils and tucked chin."},
+    {"degree": "202.5", "expected": "down-left", "verdict": "warning", "reason": "Down-left remains readable, though the horizontal left cue is subtle."},
+    {"degree": "225", "expected": "down-left", "verdict": "pass", "reason": "Eyes, nose and head turn clearly indicate down-left."},
+    {"degree": "247.5", "expected": "down-left", "verdict": "pass", "reason": "Predominantly screen-left with a residual downward cue."},
+    {"degree": "270", "expected": "left", "verdict": "pass", "reason": "Nose tip and pupils are unmistakably left of head center."},
+    {"degree": "292.5", "expected": "up-left", "verdict": "pass", "reason": "Screen-left direction remains while the gaze rises."},
+    {"degree": "315", "expected": "up-left", "verdict": "pass", "reason": "Balanced up-left eye and head cues."},
+    {"degree": "337.5", "expected": "up-left", "verdict": "pass", "reason": "Near-frontal up-left and continuous toward 000."}
+  ],
+  "continuity_resolution": "157.5 to 180 widens naturally from right three-quarter to frontal-down while feet, baseline and practical scale stay stable. 202.5 to 225 is a controlled first clear head-and-prop yaw with stable torso and attached tea props, not a conspicuous snap.",
+  "hard_failures": [],
+  "repair_note": null
+}

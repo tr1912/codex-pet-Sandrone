@@ -1,0 +1,15 @@
+{
+  "atlas": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/repair-jumping/final/spritesheet-repaired.png",
+  "output_dir": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/repair-jumping/despilled-frames",
+  "frame_counts": {
+    "idle": 6,
+    "running-right": 8,
+    "running-left": 8,
+    "waving": 4,
+    "jumping": 5,
+    "failed": 8,
+    "waiting": 6,
+    "running": 6,
+    "review": 6
+  }
+}

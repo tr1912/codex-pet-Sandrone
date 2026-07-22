@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "date": "2026-07-23",
+  "state": "jumping",
+  "design": "five-frame arms-crossed tsundere foot-stomp loop",
+  "reference_count": 1,
+  "reference": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/references/reference-01.jpg",
+  "final_atlas": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/repair-jumping/final/spritesheet-final.webp",
+  "final_atlas_sha256": "c50e09caec3e31c748454f96c922335ee856bf9b845ebc49cf13a585bba8e24f",
+  "validation": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/repair-jumping/qa/validation.json",
+  "outside_row_changed_pixels": 0,
+  "unused_target_alpha_pixels": 0,
+  "transparent_rgb_residue_pixels": 0,
+  "visual_qa": "pass",
+  "old_preview_backup": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/back/jumping.gif",
+  "old_preview_sha256": "947f6cfd6c8150a8eb5572fbeeed6c574ebb39688b823d20f5c7bbc17e5a6125"
+}

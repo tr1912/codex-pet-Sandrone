@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run",
+  "spritesheet": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/final/spritesheet-extended.webp",
+  "validation": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/final/validation-extended.json",
+  "installed_validation": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/final/validation-installed.json",
+  "chroma_despill": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/qa/chroma-despill-extended.json",
+  "contact_sheet": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/qa/contact-sheet-extended.png",
+  "direction_sheet": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/qa/look-directions.png",
+  "direction_semantics": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/qa/direction-semantics.json",
+  "blind_direction_validation": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/qa/direction-blind-validation.json",
+  "blind_review_resolution": null,
+  "continuity": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/qa/look-continuity.json",
+  "review": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/qa/review.json",
+  "package": "/Users/wangxiao/.codex/pets/tea-sandrone",
+  "last_repair": {
+    "date": "2026-07-23",
+    "state": "jumping",
+    "description": "five-frame arms-crossed tsundere foot-stomp loop",
+    "single_reference": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/references/reference-01.jpg",
+    "backup_gif": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/back/jumping.gif",
+    "backup_gif_sha256": "947f6cfd6c8150a8eb5572fbeeed6c574ebb39688b823d20f5c7bbc17e5a6125",
+    "repair_validation": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/repair-jumping/qa/validation.json",
+    "pixel_preservation": "/Users/wangxiao/专项/desk pet/tea-sandrone-pet-run/repair-jumping/qa/final-row-replacement.json",
+    "visual_qa": "pass"
+  }
+}
